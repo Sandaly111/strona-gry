@@ -18,7 +18,11 @@
         <a href="#about">O nas</a>
     </nav>
 
-    <div class="online">● ONLINE</div>
+    <div class="music-controls">
+    <button id="musicToggle">♫ WŁĄCZ MUZYKĘ</button>
+    <input id="volumeControl" type="range"
+           min="0" max="0.15" step="0.01" value="0.04">
+</div>
 </header>
 
 <section class="hero" id="home">
@@ -53,8 +57,28 @@
                 <button class="play-button" data-game="clicker">GRAJ TERAZ →</button>
             </div>
         </div>
+        
+<div class="game-card">
+    <div class="game-image snake-image">🐍</div>
+    <div class="game-info">
+        <span class="category">ARCADE</span>
+        <h3>Snake</h3>
+        <p>Zbieraj jedzenie, rośnij i unikaj zderzeń!</p>
+        <button class="play-button" data-game="snake">GRAJ TERAZ →</button>
+    </div>
+</div>
 
-        <div class="game-card">
+<div class="game-card">
+    <div class="game-image memory-image">🧠</div>
+    <div class="game-info">
+        <span class="category">LOGICZNA</span>
+        <h3>Memory</h3>
+        <p>Znajdź wszystkie pasujące pary kart!</p>
+        <button class="play-button" data-game="memory">GRAJ TERAZ →</button>
+    </div>
+</div>                                                                                  
+
+      <div class="game-card"> 
             <div class="game-image guess-image">🔢</div>
             <div class="game-info">
                 <span class="category">LOGICZNA</span>
