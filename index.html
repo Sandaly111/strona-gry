@@ -1,0 +1,135 @@
+
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GameZone 2.0 - Portal Gier</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+    <a href="#" class="logo">GAME<span>ZONE</span></a>
+
+    <nav>
+        <a href="#home">Główna</a>
+        <a href="#games">Gry</a>
+        <a href="#about">O nas</a>
+    </nav>
+
+    <div class="online">● ONLINE</div>
+</header>
+
+<section class="hero" id="home">
+    <div class="hero-content">
+        <p class="tag">⚡ TWOJE CENTRUM ROZRYWKI</p>
+        <h1>WEJDŹ DO<br><span>ŚWIATA GIER</span></h1>
+        <p class="description">
+            Odkrywaj gry, zdobywaj punkty i bij rekordy.
+            Tutaj zaczyna się Twoja przygoda!
+        </p>
+        <a href="#games" class="main-button">ZAGRAJ TERAZ →</a>
+    </div>
+
+    <div class="hero-icon">🎮</div>
+</section>
+
+<section class="games-section" id="games">
+    <div class="section-heading">
+        <p class="tag">WYBIERZ SWOJĄ ROZGRYWKĘ</p>
+        <h2>NASZE <span>GRY</span></h2>
+        <p>Wybierz grę i pokaż, na co Cię stać!</p>
+    </div>
+
+    <div class="game-grid">
+
+        <div class="game-card">
+            <div class="game-image clicker-image">🖱️</div>
+            <div class="game-info">
+                <span class="category">ARCADE</span>
+                <h3>Super Clicker</h3>
+                <p>Klikaj, zdobywaj punkty i bij rekordy!</p>
+                <button class="play-button" data-game="clicker">GRAJ TERAZ →</button>
+            </div>
+        </div>
+
+        <div class="game-card">
+            <div class="game-image guess-image">🔢</div>
+            <div class="game-info">
+                <span class="category">LOGICZNA</span>
+                <h3>Zgadnij liczbę</h3>
+                <p>Odgadnij tajemniczą liczbę od 1 do 100.</p>
+                <button class="play-button" data-game="guess">GRAJ TERAZ →</button>
+            </div>
+        </div>
+
+        <div class="game-card">
+            <div class="game-image rps-image">✊</div>
+            <div class="game-info">
+                <span class="category">KLASYCZNA</span>
+                <h3>Papier, kamień, nożyce</h3>
+                <p>Zmierz się z komputerem!</p>
+                <button class="play-button" data-game="rps">GRAJ TERAZ →</button>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section class="game-area" id="gameArea">
+    <div class="game-window">
+        <button class="close-button" id="closeGame">✕ ZAMKNIJ</button>
+
+        <div id="clicker" class="game-panel">
+            <p class="tag">ARCADE</p>
+            <h2>SUPER CLICKER</h2>
+            <p>Twoje punkty:</p>
+            <div class="score" id="clickScore">0</div>
+            <button class="big-game-button" id="clickButton">KLIKNIJ MNIE! ⚡</button>
+            <button class="reset-button" id="resetClicker">RESETUJ</button>
+        </div>
+
+        <div id="guess" class="game-panel">
+            <p class="tag">LOGICZNA</p>
+            <h2>ZGADNIJ LICZBĘ</h2>
+            <p>Wylosowałem liczbę od 1 do 100. Zgadniesz?</p>
+            <input type="number" id="guessInput" min="1" max="100" placeholder="Wpisz liczbę">
+            <button class="big-game-button" id="guessButton">SPRAWDŹ</button>
+            <p id="guessMessage">Powodzenia! 🍀</p>
+            <p>Próby: <span id="attempts">0</span></p>
+            <button class="reset-button" id="resetGuess">NOWA GRA</button>
+        </div>
+
+        <div id="rps" class="game-panel">
+            <p class="tag">KLASYCZNA</p>
+            <h2>PAPIER, KAMIEŃ, NOŻYCE</h2>
+            <p>Wybierz swój ruch:</p>
+
+            <div class="rps-buttons">
+                <button data-choice="kamień">✊</button>
+                <button data-choice="papier">✋</button>
+                <button data-choice="nożyce">✌️</button>
+            </div>
+
+            <p id="rpsMessage">Czekam na Twój ruch!</p>
+            <p>Ty: <span id="playerScore">0</span> | Komputer: <span id="computerScore">0</span></p>
+            <button class="reset-button" id="resetRps">RESETUJ WYNIK</button>
+        </div>
+    </div>
+</section>
+
+<section class="about" id="about">
+    <p class="tag">GAMEZONE 2.0</p>
+    <h2>GRAJ. WYGRYWAJ. <span>POWTARZAJ.</span></h2>
+    <p>Jedno miejsce, wiele możliwości i nieskończona zabawa!</p>
+</section>
+
+<footer>
+    <a href="#" class="logo">GAME<span>ZONE</span></a>
+    <p>© 2026 GameZone 2.0 | Stworzone dla graczy 🎮</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
